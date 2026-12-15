@@ -11,7 +11,7 @@
 <header class="ust"><a href="../../">Rivorya Yazılım</a> · <a href="../destek/">Support</a> · <a href="../gizlilik/" hreflang="tr">Türkçe</a></header>
 
 <h1>Otobüs Filo Patronu Privacy Policy</h1>
-<p class="soluk">Effective date: 15.12.2026 · Version 1.8 · The Turkish text is the governing version.</p>
+<p class="soluk">Effective date: 15.12.2026 · Version 1.9 · The Turkish text is the governing version.</p>
 
 <p><strong>Controller.</strong> Rivorya Yazılım · Görkem Öztürk (sole proprietor), İzmir, Türkiye ·
 <a href="mailto:gorkemoa34@gmail.com">gorkemoa34@gmail.com</a>. This notice is also our disclosure under Turkish Personal Data
@@ -22,6 +22,12 @@ progress, purchased items and their transaction numbers, settings) is stored on 
 may include it. In versions with cloud save, a copy is kept on our server (hosted in Türkiye) under a random player number so that
 you can restore it after reinstalling or changing phones. If you choose to link your company to your Apple or Google account, we
 store only a one-way hash of the account identifier to recognise your company; we do not receive your name or e-mail address.
+The server copy also contains the save game's signature, the results of the cheat checks and Apple's record of purchases that have
+not been sent yet (see Purchases). <strong>Cheat checks:</strong> the game checks whether the save file has been changed outside the
+game, whether in-game money has been changed by a cheat program and whether the phone is jailbroken; the result (only yes / no and
+how many times) reaches our server inside your save game. To prevent cheating in the league and in cloud save, our server flags this
+under your player number; only we see these flags and they are deleted after 90 days. No other information, such as which apps are
+installed, is sent.
 To have the server copy deleted, e-mail us your player number (shown in the corner of the main menu, starting with "FP-").</p>
 
 <p><strong>Weekly league.</strong> In versions with the weekly league, the game sends your company name, badge, level, home province,
@@ -66,7 +72,15 @@ operating system, level, cash, play time and similar) for up to two years after 
 
 <p><strong>Purchases.</strong> Payments are handled by the App Store or Google Play. We never see your payment details. Purchases are
 processed with Unity In-App Purchasing by Unity Technologies, which states that it may collect purchase history, device and user
-identifiers, approximate location and diagnostics to process and analyse purchases.</p>
+identifiers, approximate location and diagnostics to process and analyse purchases. The game receives the store's confirmation on
+the device. On iPhone, after the item you bought has been given to you, the game also sends Apple's signed record of that purchase
+(item, purchase date, transaction number, product type, store country and whether the purchase is real or a test; your name, Apple
+account, payment and card details are not in this record) with your player number over an encrypted connection to our server
+(hosted in Türkiye); without internet the record waits on your device and is sent later. Our server checks that the record comes
+from Apple and belongs to this game and to the item given, to find fake purchases or purchases copied from another player and keep
+the league and the game fair. If the check fails, the item you bought is not taken back; our server flags it under your player
+number; only we see these flags and they are deleted after 90 days. Our server keeps not the record itself but only an irreversible
+hash of the transaction number, the item, the purchase day, whether the purchase was real or a test, and the result of the check.</p>
 
 <p><strong>Ads.</strong> Rewarded videos are served by Google AdMob. Google's SDK collects your IP address (to estimate approximate
 location), app interactions, advertising data (ads you have seen), diagnostics and device identifiers (advertising ID) for ad
@@ -85,12 +99,14 @@ Settings → Gizlilik (Privacy) → İSTATİSTİK (Statistics) is off. See the
 <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
 
 <p><strong>Legal bases (KVKK art. 5).</strong> Providing the game (contract), legitimate interest (usage, performance and error statistics, ad delivery, measurement, fraud
-prevention, league cheat prevention, Meta campaign measurement without the advertising identifier), and consent (personalised ads and tracking, including
+prevention, cheat prevention in the league and the game, including checks of the save game and of purchases, Meta campaign measurement without the advertising identifier), and consent (personalised ads and tracking, including
 sending the advertising identifier to Meta).</p>
 
 <p><strong>Transfers abroad.</strong> Apple, Google, Meta and Unity may process data outside Türkiye, in line with KVKK art. 9.</p>
 
-<p><strong>Retention.</strong> On-device data stays until you delete the app or start a new game. The server copy of your save game is kept until you ask us to delete it. Apple, Google, Meta and Unity keep their
+<p><strong>Retention.</strong> On-device data stays until you delete the app or start a new game. The server copy of your save game is kept until you ask us to delete it. The purchase-check records are kept together with the server
+copy of your save game and deleted at once if you ask us to delete it. Cheat flags are deleted after 90 days, or at once if you ask us
+to delete your server copy; the record of a removal from the league is kept indefinitely. Apple, Google, Meta and Unity keep their
 data under their own policies.</p>
 
 <p><strong>Your rights (KVKK art. 11).</strong> You may ask whether your data is processed, request information, correction, deletion,
